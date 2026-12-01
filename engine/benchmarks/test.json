@@ -1,0 +1,606 @@
+{
+  "split": "test",
+  "k": 5,
+  "queries": 12,
+  "indexed_documents": 311,
+  "judgments_sha256": "fefb1460a7e417c74b5111dacf4f032fed809a6a2347f4cb2cd0d44293445788",
+  "methods": {
+    "fts": {
+      "hit_at_k": 0.5833,
+      "mrr_at_k": 0.5,
+      "median_seconds": 0.0578,
+      "cases": [
+        {
+          "query": "Сколько полагалось Дмитрию Михайловичу Голицыну за год службы?",
+          "expected": [
+            "doc_72db9e3fe1b25eeff3c43cecc4a54093"
+          ],
+          "returned": [
+            "doc_72db9e3fe1b25eeff3c43cecc4a54093",
+            "doc_fc4c46201a1e1af0bdb4535a78a1915c",
+            "doc_6c9d7f0199251d51316330dcb71ac582",
+            "doc_6f315c1478ce9b3f264582261d1cc58d",
+            "doc_fcf9d392dd273a085cc4b9cd5af82f4a"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0971
+        },
+        {
+          "query": "Когда петербургским гражданским служащим выплатили задолженность за осень?",
+          "expected": [
+            "doc_4dc140cea1582b08906f1254a25125a2"
+          ],
+          "returned": [
+            "doc_24db5b8b525f8630d9f9bb44cb05b729",
+            "doc_77a292d439a6234304c5d3cfc6b5a000",
+            "doc_c28a7ead4968c2b6a0337930e76065d0",
+            "doc_d35fa414af5d01b603b4ec2df0f0daa6",
+            "doc_d6ea87c9e5d23cdf5d4179c16db3979a"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.035
+        },
+        {
+          "query": "Какие распоряжения получил Савенков на заставе во время эпидемии в январе?",
+          "expected": [
+            "doc_51368d7176d176965952f653f0017be6"
+          ],
+          "returned": [
+            "doc_9affe8b9e904ee61c7f8760aa4edbd1d",
+            "doc_51368d7176d176965952f653f0017be6",
+            "doc_d8cda563ed0e06e2520abff547c87a3c",
+            "doc_4c28c3b2c52cb225f658d8d3fc8abb40",
+            "doc_5cce4dd02e48cff5336a103f3e3229d0"
+          ],
+          "hit": 1,
+          "rr": 0.5,
+          "seconds": 0.118
+        },
+        {
+          "query": "Кто проверял в Москве офицеров, желавших уволиться из армии?",
+          "expected": [
+            "doc_d3e5aeea0d7066afe8d6ae48945b489d"
+          ],
+          "returned": [
+            "doc_abd6ebef9dc30796dc1e8c4e4a167277",
+            "doc_d3e5aeea0d7066afe8d6ae48945b489d",
+            "doc_0926152d799d7a5d77e139eb9f9926c2",
+            "doc_214536f0e42c8af0e1fa59ea3bc3cfdd",
+            "doc_fbc765c039dfecf9a98c43649e607948"
+          ],
+          "hit": 1,
+          "rr": 0.5,
+          "seconds": 0.0795
+        },
+        {
+          "query": "Какие наказания отменили при восшествии императора на престол?",
+          "expected": [
+            "doc_5ad6af13a510abd9480dd4242f6db5b8"
+          ],
+          "returned": [
+            "doc_864542c4aa4bf008f3782dfeb1caa0d2",
+            "doc_dd62462d97d43ac24cc157a269b1ad06",
+            "doc_691337128e170ab51023ff323edc979d",
+            "doc_2b01ea83a26efcf0b30420b1b17b226e",
+            "doc_27027d8abe4c95835c89ed60d825de57"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.0603
+        },
+        {
+          "query": "Почему Петру Вульфу разрешили оставить деревни без оплаты?",
+          "expected": [
+            "doc_017fd34791026ff495e08470f13bbea8"
+          ],
+          "returned": [
+            "doc_017fd34791026ff495e08470f13bbea8",
+            "doc_ac4a14ac449d2cf0d0253f3eabcbbcfc",
+            "doc_018336c9dfa404d3b5a739cc3fcb2636",
+            "doc_5211d19c2c5f55f41ea55ab86577ed27",
+            "doc_d874c8e832a4a5ae09db3d25b6dc683b"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0554
+        },
+        {
+          "query": "На какой оклад мог рассчитывать Лихарев во время управления Архангельском?",
+          "expected": [
+            "doc_7f9455a3243321fdc5c1fb8926e9fff0"
+          ],
+          "returned": [
+            "doc_7a5dfd8e3252a29d7d6e632a84602043",
+            "doc_d9c72ea71e7d2008ea7771b78625fed8",
+            "doc_1f86c031baacf05f841f86a355beb71f",
+            "doc_55207ac36b42fe42295c4d5b332c5412",
+            "doc_b43e8521e283ede9b6f7dc4bdeb9f455"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.0615
+        },
+        {
+          "query": "Какие памятные награды отправляли за границу в честь коронации?",
+          "expected": [
+            "doc_558b8a59cba9b1329cf4793735ff8caf"
+          ],
+          "returned": [
+            "doc_558b8a59cba9b1329cf4793735ff8caf",
+            "doc_dd62462d97d43ac24cc157a269b1ad06",
+            "doc_496811869e282410ddcccf617382d3c9",
+            "doc_6a2427c6051dadaa3822f0775d1173f0",
+            "doc_2b01ea83a26efcf0b30420b1b17b226e"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.052
+        },
+        {
+          "query": "Как оплатили доставку венгерского вина в Ригу?",
+          "expected": [
+            "doc_fd05bf2570314d4269e911837d41f96e"
+          ],
+          "returned": [
+            "doc_fd05bf2570314d4269e911837d41f96e",
+            "doc_18e286aba0e64197ccf98f06bf0db9d8",
+            "doc_5de7f80d685505b2c05fb4b491e429e6",
+            "doc_77a292d439a6234304c5d3cfc6b5a000",
+            "doc_7f2b55896832b6f3dcb5043b2ec2a427"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0356
+        },
+        {
+          "query": "Как довели численность сербской воинской части до шестисот человек?",
+          "expected": [
+            "doc_934800f5148574b4577040299aec04e5"
+          ],
+          "returned": [
+            "doc_18088cff4584eda9c22b4f584d72a42f",
+            "doc_1f9132b20785a17ed768b56b846b5d99",
+            "doc_ef33a5dead132cd69050175082429d17",
+            "doc_97d16cd7cfebbe811608cfaa70c0bdaf",
+            "doc_efb331ce4cf25080e647ebcf69a00e88"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.0461
+        },
+        {
+          "query": "Где задержали два полка, направлявшихся в Персию?",
+          "expected": [
+            "doc_5cce4dd02e48cff5336a103f3e3229d0"
+          ],
+          "returned": [
+            "doc_5cce4dd02e48cff5336a103f3e3229d0",
+            "doc_72cf7339008938bc56fe60d81b28bc08",
+            "doc_77a292d439a6234304c5d3cfc6b5a000",
+            "doc_a4ef2d0fd753a1803978db6fa3566637",
+            "doc_a6b1d89daffd57c47b5ad408d240fa2a"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0541
+        },
+        {
+          "query": "Как младшие командиры в Астрахани получали офицерские звания?",
+          "expected": [
+            "doc_abd6ebef9dc30796dc1e8c4e4a167277"
+          ],
+          "returned": [
+            "doc_086643d898b218b79ba54126fef078d5",
+            "doc_d8cda563ed0e06e2520abff547c87a3c",
+            "doc_7b5e6c743914515c96b8096e03c785d4",
+            "doc_bab1daf38bbbd9ab1d6e21ee46115e7b",
+            "doc_ef9474bdb2f6c43eadb362988b5f67a3"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.0638
+        }
+      ]
+    },
+    "e5": {
+      "hit_at_k": 0.9167,
+      "mrr_at_k": 0.7292,
+      "median_seconds": 0.0656,
+      "cases": [
+        {
+          "query": "Сколько полагалось Дмитрию Михайловичу Голицыну за год службы?",
+          "expected": [
+            "doc_72db9e3fe1b25eeff3c43cecc4a54093"
+          ],
+          "returned": [
+            "doc_72db9e3fe1b25eeff3c43cecc4a54093",
+            "doc_d3e5aeea0d7066afe8d6ae48945b489d",
+            "doc_6c9d7f0199251d51316330dcb71ac582",
+            "doc_00823299fa6f73200534688b194da1ca",
+            "doc_4db5a3825e7b4c36a233c06517714b92"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0674
+        },
+        {
+          "query": "Когда петербургским гражданским служащим выплатили задолженность за осень?",
+          "expected": [
+            "doc_4dc140cea1582b08906f1254a25125a2"
+          ],
+          "returned": [
+            "doc_55207ac36b42fe42295c4d5b332c5412",
+            "doc_d35fa414af5d01b603b4ec2df0f0daa6",
+            "doc_d8ccecfd72f1f69619805c2ce777b232",
+            "doc_4dc140cea1582b08906f1254a25125a2",
+            "doc_1b99f773741c2e6aebc1159824e1063f"
+          ],
+          "hit": 1,
+          "rr": 0.25,
+          "seconds": 0.0664
+        },
+        {
+          "query": "Какие распоряжения получил Савенков на заставе во время эпидемии в январе?",
+          "expected": [
+            "doc_51368d7176d176965952f653f0017be6"
+          ],
+          "returned": [
+            "doc_9affe8b9e904ee61c7f8760aa4edbd1d",
+            "doc_51368d7176d176965952f653f0017be6",
+            "doc_eb65c5ab900ccef1a663d3d12c1f05fd",
+            "doc_cf25b9cbc5e550fc427877074527f05c",
+            "doc_d8cda563ed0e06e2520abff547c87a3c"
+          ],
+          "hit": 1,
+          "rr": 0.5,
+          "seconds": 0.0652
+        },
+        {
+          "query": "Кто проверял в Москве офицеров, желавших уволиться из армии?",
+          "expected": [
+            "doc_d3e5aeea0d7066afe8d6ae48945b489d"
+          ],
+          "returned": [
+            "doc_6a2427c6051dadaa3822f0775d1173f0",
+            "doc_a9e336633278d579705cbc72668b5239",
+            "doc_31e92614fa2f3f0513125b20c6f26b8a",
+            "doc_a9e9a80ce1b23b0c2577a96298f03a76",
+            "doc_799410df215b54ea549d7ddfee6437cb"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.0663
+        },
+        {
+          "query": "Какие наказания отменили при восшествии императора на престол?",
+          "expected": [
+            "doc_5ad6af13a510abd9480dd4242f6db5b8"
+          ],
+          "returned": [
+            "doc_5ad6af13a510abd9480dd4242f6db5b8",
+            "doc_691337128e170ab51023ff323edc979d",
+            "doc_fdb71bc066e7f060c390308b24d62930",
+            "doc_864542c4aa4bf008f3782dfeb1caa0d2",
+            "doc_448489d125518b4e9d69900900efe9c4"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0656
+        },
+        {
+          "query": "Почему Петру Вульфу разрешили оставить деревни без оплаты?",
+          "expected": [
+            "doc_017fd34791026ff495e08470f13bbea8"
+          ],
+          "returned": [
+            "doc_017fd34791026ff495e08470f13bbea8",
+            "doc_ce89f4d39b5a87f2da6bf8392e4ef165",
+            "doc_bf38229f73caa82a472ceca4a16546e4",
+            "doc_8a0683bfe522f60860c61b1896ced057",
+            "doc_6f315c1478ce9b3f264582261d1cc58d"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0654
+        },
+        {
+          "query": "На какой оклад мог рассчитывать Лихарев во время управления Архангельском?",
+          "expected": [
+            "doc_7f9455a3243321fdc5c1fb8926e9fff0"
+          ],
+          "returned": [
+            "doc_7f9455a3243321fdc5c1fb8926e9fff0",
+            "doc_327d7637ba6b4a7960984eefc79b04c6",
+            "doc_6dd64b6b56c73e6a15fd98e04187d18a",
+            "doc_d9c72ea71e7d2008ea7771b78625fed8",
+            "doc_691337128e170ab51023ff323edc979d"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0626
+        },
+        {
+          "query": "Какие памятные награды отправляли за границу в честь коронации?",
+          "expected": [
+            "doc_558b8a59cba9b1329cf4793735ff8caf"
+          ],
+          "returned": [
+            "doc_9affe8b9e904ee61c7f8760aa4edbd1d",
+            "doc_558b8a59cba9b1329cf4793735ff8caf",
+            "doc_cf25b9cbc5e550fc427877074527f05c",
+            "doc_2cb6770b2ba0e33c12f2e46c72a7a27a",
+            "doc_79c7392ee82c215e9683dbbc65527f6d"
+          ],
+          "hit": 1,
+          "rr": 0.5,
+          "seconds": 0.0656
+        },
+        {
+          "query": "Как оплатили доставку венгерского вина в Ригу?",
+          "expected": [
+            "doc_fd05bf2570314d4269e911837d41f96e"
+          ],
+          "returned": [
+            "doc_fd05bf2570314d4269e911837d41f96e",
+            "doc_18e286aba0e64197ccf98f06bf0db9d8",
+            "doc_32337ba2c37a77f7487dbf5f5b4fdb42",
+            "doc_55207ac36b42fe42295c4d5b332c5412",
+            "doc_5de7f80d685505b2c05fb4b491e429e6"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0677
+        },
+        {
+          "query": "Как довели численность сербской воинской части до шестисот человек?",
+          "expected": [
+            "doc_934800f5148574b4577040299aec04e5"
+          ],
+          "returned": [
+            "doc_934800f5148574b4577040299aec04e5",
+            "doc_27027d8abe4c95835c89ed60d825de57",
+            "doc_448489d125518b4e9d69900900efe9c4",
+            "doc_6dd64b6b56c73e6a15fd98e04187d18a",
+            "doc_1f9132b20785a17ed768b56b846b5d99"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0636
+        },
+        {
+          "query": "Где задержали два полка, направлявшихся в Персию?",
+          "expected": [
+            "doc_5cce4dd02e48cff5336a103f3e3229d0"
+          ],
+          "returned": [
+            "doc_a4ef2d0fd753a1803978db6fa3566637",
+            "doc_5cce4dd02e48cff5336a103f3e3229d0",
+            "doc_ef9474bdb2f6c43eadb362988b5f67a3",
+            "doc_12acb123682d7bdd38c3604e373271d0",
+            "doc_77a292d439a6234304c5d3cfc6b5a000"
+          ],
+          "hit": 1,
+          "rr": 0.5,
+          "seconds": 0.0661
+        },
+        {
+          "query": "Как младшие командиры в Астрахани получали офицерские звания?",
+          "expected": [
+            "doc_abd6ebef9dc30796dc1e8c4e4a167277"
+          ],
+          "returned": [
+            "doc_abd6ebef9dc30796dc1e8c4e4a167277",
+            "doc_bab1daf38bbbd9ab1d6e21ee46115e7b",
+            "doc_6c97bfe73ca42567fac613f1265be493",
+            "doc_ef9474bdb2f6c43eadb362988b5f67a3",
+            "doc_9affe8b9e904ee61c7f8760aa4edbd1d"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0637
+        }
+      ]
+    },
+    "hybrid": {
+      "hit_at_k": 0.8333,
+      "mrr_at_k": 0.6319,
+      "median_seconds": 0.0955,
+      "cases": [
+        {
+          "query": "Сколько полагалось Дмитрию Михайловичу Голицыну за год службы?",
+          "expected": [
+            "doc_72db9e3fe1b25eeff3c43cecc4a54093"
+          ],
+          "returned": [
+            "doc_72db9e3fe1b25eeff3c43cecc4a54093",
+            "doc_6c9d7f0199251d51316330dcb71ac582",
+            "doc_d3e5aeea0d7066afe8d6ae48945b489d",
+            "doc_fc4c46201a1e1af0bdb4535a78a1915c",
+            "doc_4db5a3825e7b4c36a233c06517714b92"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.1092
+        },
+        {
+          "query": "Когда петербургским гражданским служащим выплатили задолженность за осень?",
+          "expected": [
+            "doc_4dc140cea1582b08906f1254a25125a2"
+          ],
+          "returned": [
+            "doc_d35fa414af5d01b603b4ec2df0f0daa6",
+            "doc_55207ac36b42fe42295c4d5b332c5412",
+            "doc_c28a7ead4968c2b6a0337930e76065d0",
+            "doc_d8ccecfd72f1f69619805c2ce777b232",
+            "doc_24db5b8b525f8630d9f9bb44cb05b729"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.0732
+        },
+        {
+          "query": "Какие распоряжения получил Савенков на заставе во время эпидемии в январе?",
+          "expected": [
+            "doc_51368d7176d176965952f653f0017be6"
+          ],
+          "returned": [
+            "doc_9affe8b9e904ee61c7f8760aa4edbd1d",
+            "doc_51368d7176d176965952f653f0017be6",
+            "doc_d8cda563ed0e06e2520abff547c87a3c",
+            "doc_cf25b9cbc5e550fc427877074527f05c",
+            "doc_4c28c3b2c52cb225f658d8d3fc8abb40"
+          ],
+          "hit": 1,
+          "rr": 0.5,
+          "seconds": 0.1278
+        },
+        {
+          "query": "Кто проверял в Москве офицеров, желавших уволиться из армии?",
+          "expected": [
+            "doc_d3e5aeea0d7066afe8d6ae48945b489d"
+          ],
+          "returned": [
+            "doc_d3e5aeea0d7066afe8d6ae48945b489d",
+            "doc_31e92614fa2f3f0513125b20c6f26b8a",
+            "doc_402798f49629e9e6744d8aab52c33a7e",
+            "doc_a9e9a80ce1b23b0c2577a96298f03a76",
+            "doc_fbc765c039dfecf9a98c43649e607948"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.1037
+        },
+        {
+          "query": "Какие наказания отменили при восшествии императора на престол?",
+          "expected": [
+            "doc_5ad6af13a510abd9480dd4242f6db5b8"
+          ],
+          "returned": [
+            "doc_691337128e170ab51023ff323edc979d",
+            "doc_864542c4aa4bf008f3782dfeb1caa0d2",
+            "doc_5ad6af13a510abd9480dd4242f6db5b8",
+            "doc_448489d125518b4e9d69900900efe9c4",
+            "doc_a9e9a80ce1b23b0c2577a96298f03a76"
+          ],
+          "hit": 1,
+          "rr": 0.3333333333333333,
+          "seconds": 0.0928
+        },
+        {
+          "query": "Почему Петру Вульфу разрешили оставить деревни без оплаты?",
+          "expected": [
+            "doc_017fd34791026ff495e08470f13bbea8"
+          ],
+          "returned": [
+            "doc_017fd34791026ff495e08470f13bbea8",
+            "doc_ce89f4d39b5a87f2da6bf8392e4ef165",
+            "doc_8a0683bfe522f60860c61b1896ced057",
+            "doc_bf38229f73caa82a472ceca4a16546e4",
+            "doc_fcf9d392dd273a085cc4b9cd5af82f4a"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0947
+        },
+        {
+          "query": "На какой оклад мог рассчитывать Лихарев во время управления Архангельском?",
+          "expected": [
+            "doc_7f9455a3243321fdc5c1fb8926e9fff0"
+          ],
+          "returned": [
+            "doc_d9c72ea71e7d2008ea7771b78625fed8",
+            "doc_7f9455a3243321fdc5c1fb8926e9fff0",
+            "doc_6dd64b6b56c73e6a15fd98e04187d18a",
+            "doc_1f86c031baacf05f841f86a355beb71f",
+            "doc_72cb734260fe9a0ca551aeecbb0b3af0"
+          ],
+          "hit": 1,
+          "rr": 0.5,
+          "seconds": 0.0952
+        },
+        {
+          "query": "Какие памятные награды отправляли за границу в честь коронации?",
+          "expected": [
+            "doc_558b8a59cba9b1329cf4793735ff8caf"
+          ],
+          "returned": [
+            "doc_558b8a59cba9b1329cf4793735ff8caf",
+            "doc_9affe8b9e904ee61c7f8760aa4edbd1d",
+            "doc_05780b9cbcd672b60171fc327a2b033e",
+            "doc_eb65c5ab900ccef1a663d3d12c1f05fd",
+            "doc_bab1daf38bbbd9ab1d6e21ee46115e7b"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0968
+        },
+        {
+          "query": "Как оплатили доставку венгерского вина в Ригу?",
+          "expected": [
+            "doc_fd05bf2570314d4269e911837d41f96e"
+          ],
+          "returned": [
+            "doc_fd05bf2570314d4269e911837d41f96e",
+            "doc_18e286aba0e64197ccf98f06bf0db9d8",
+            "doc_5de7f80d685505b2c05fb4b491e429e6",
+            "doc_32337ba2c37a77f7487dbf5f5b4fdb42",
+            "doc_9272cf470a9e52ccfbd6b02b110955da"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0812
+        },
+        {
+          "query": "Как довели численность сербской воинской части до шестисот человек?",
+          "expected": [
+            "doc_934800f5148574b4577040299aec04e5"
+          ],
+          "returned": [
+            "doc_1f9132b20785a17ed768b56b846b5d99",
+            "doc_6dd64b6b56c73e6a15fd98e04187d18a",
+            "doc_27027d8abe4c95835c89ed60d825de57",
+            "doc_934800f5148574b4577040299aec04e5",
+            "doc_efb331ce4cf25080e647ebcf69a00e88"
+          ],
+          "hit": 1,
+          "rr": 0.25,
+          "seconds": 0.1064
+        },
+        {
+          "query": "Где задержали два полка, направлявшихся в Персию?",
+          "expected": [
+            "doc_5cce4dd02e48cff5336a103f3e3229d0"
+          ],
+          "returned": [
+            "doc_5cce4dd02e48cff5336a103f3e3229d0",
+            "doc_a4ef2d0fd753a1803978db6fa3566637",
+            "doc_77a292d439a6234304c5d3cfc6b5a000",
+            "doc_ef9474bdb2f6c43eadb362988b5f67a3",
+            "doc_72cf7339008938bc56fe60d81b28bc08"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0711
+        },
+        {
+          "query": "Как младшие командиры в Астрахани получали офицерские звания?",
+          "expected": [
+            "doc_abd6ebef9dc30796dc1e8c4e4a167277"
+          ],
+          "returned": [
+            "doc_bab1daf38bbbd9ab1d6e21ee46115e7b",
+            "doc_6c97bfe73ca42567fac613f1265be493",
+            "doc_ef9474bdb2f6c43eadb362988b5f67a3",
+            "doc_d8cda563ed0e06e2520abff547c87a3c",
+            "doc_9affe8b9e904ee61c7f8760aa4edbd1d"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.0959
+        }
+      ]
+    }
+  }
+}

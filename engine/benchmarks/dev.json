@@ -1,0 +1,414 @@
+{
+  "split": "dev",
+  "k": 5,
+  "queries": 8,
+  "indexed_documents": 311,
+  "judgments_sha256": "fefb1460a7e417c74b5111dacf4f032fed809a6a2347f4cb2cd0d44293445788",
+  "methods": {
+    "fts": {
+      "hit_at_k": 0.75,
+      "mrr_at_k": 0.55,
+      "median_seconds": 0.0585,
+      "cases": [
+        {
+          "query": "Кому передали награды из канцелярии Меншикова в первый день года?",
+          "expected": [
+            "doc_270bb2e3a58af33af970aed4415ca9e9"
+          ],
+          "returned": [
+            "doc_9c803a644bcb840073cb9253637405b4",
+            "doc_12c3e63bf53ad75d5d11916979c3c139",
+            "doc_2ed449df489b677e02d589dd836487d4",
+            "doc_6283892986d56f708ab6399fc5aa7a57",
+            "doc_6f794d40ee060bd97be4f3439e02b52f"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.1727
+        },
+        {
+          "query": "Чем рассчитались с поставщиком драгоценного кольца для царевны Натальи?",
+          "expected": [
+            "doc_45ef74278a6b26c033296fabe72c986d"
+          ],
+          "returned": [
+            "doc_67dc2238d852d81065157787653c4cf9",
+            "doc_a935ba474c235e1054dd5c1442ba53bd",
+            "doc_b01f67b73009ee26177837a3d186f767",
+            "doc_ddf59ead3abe70f9ed6e0c7677f26aed",
+            "doc_45ef74278a6b26c033296fabe72c986d"
+          ],
+          "hit": 1,
+          "rr": 0.2,
+          "seconds": 0.0412
+        },
+        {
+          "query": "Как в январе взимали налог с купцов и крестьян?",
+          "expected": [
+            "doc_4d5b613aab91f545de836b97a65b5be9"
+          ],
+          "returned": [
+            "doc_d35fa414af5d01b603b4ec2df0f0daa6",
+            "doc_270bb2e3a58af33af970aed4415ca9e9",
+            "doc_30ed64ffa8a2a33729e2831dae204248",
+            "doc_3dc462c5c66d393bf6a73bace2f95f2d",
+            "doc_47d94ccc8d5d57ad321c84ae9ce10c98"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.0562
+        },
+        {
+          "query": "Кто принял обязанности Витвера после его перевода в Брянск?",
+          "expected": [
+            "doc_d6ea87c9e5d23cdf5d4179c16db3979a"
+          ],
+          "returned": [
+            "doc_d6ea87c9e5d23cdf5d4179c16db3979a",
+            "doc_68bfbfa7abcc652bbb410620e475e62f",
+            "doc_151a4f8a6f570f7946c1d7c18f819f31",
+            "doc_3ef60696baf2ab8ed0483b1966a4c451",
+            "doc_2e7435c9073232c38cc8a6ce5e9b7be6"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0587
+        },
+        {
+          "query": "Как полк преображенцев пополнял потери личного состава?",
+          "expected": [
+            "doc_310de3fcd8d6c1344c0437cf36c3453f"
+          ],
+          "returned": [
+            "doc_72cf7339008938bc56fe60d81b28bc08",
+            "doc_77a292d439a6234304c5d3cfc6b5a000",
+            "doc_a4ef2d0fd753a1803978db6fa3566637",
+            "doc_a6b1d89daffd57c47b5ad408d240fa2a",
+            "doc_310de3fcd8d6c1344c0437cf36c3453f"
+          ],
+          "hit": 1,
+          "rr": 0.2,
+          "seconds": 0.0651
+        },
+        {
+          "query": "Кто разрешил Вахтангу покинуть Персию и приехать в Москву?",
+          "expected": [
+            "doc_43e8db3b084f5dc0e5c45d07d23092e5"
+          ],
+          "returned": [
+            "doc_43e8db3b084f5dc0e5c45d07d23092e5",
+            "doc_525ae8e517fffc6c9f2bcfc016472d2a",
+            "doc_7bf1bfdc4e6eb4e65425f59cdbc65ec4",
+            "doc_8b733b33ec2daf621e345079c94337cf",
+            "doc_fbc765c039dfecf9a98c43649e607948"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0645
+        },
+        {
+          "query": "Как взыскивали бумаги Петра Бестужева в Митаве?",
+          "expected": [
+            "doc_d874c8e832a4a5ae09db3d25b6dc683b"
+          ],
+          "returned": [
+            "doc_d874c8e832a4a5ae09db3d25b6dc683b",
+            "doc_018336c9dfa404d3b5a739cc3fcb2636",
+            "doc_5211d19c2c5f55f41ea55ab86577ed27",
+            "doc_ac4a14ac449d2cf0d0253f3eabcbbcfc",
+            "doc_d8ccecfd72f1f69619805c2ce777b232"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0568
+        },
+        {
+          "query": "Кто разбирал спор военного с Солотчинским монастырём?",
+          "expected": [
+            "doc_b66f83fa641d66e94455dc47458a9bed"
+          ],
+          "returned": [
+            "doc_b66f83fa641d66e94455dc47458a9bed",
+            "doc_31e92614fa2f3f0513125b20c6f26b8a",
+            "doc_c28a7ead4968c2b6a0337930e76065d0",
+            "doc_cb21c2e3a59da6af111da2e22dd2ac58",
+            "doc_dadd180fb2096e147867d0dced3a2739"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0582
+        }
+      ]
+    },
+    "e5": {
+      "hit_at_k": 0.75,
+      "mrr_at_k": 0.6562,
+      "median_seconds": 0.0633,
+      "cases": [
+        {
+          "query": "Кому передали награды из канцелярии Меншикова в первый день года?",
+          "expected": [
+            "doc_270bb2e3a58af33af970aed4415ca9e9"
+          ],
+          "returned": [
+            "doc_8dc5c16c739588c2d8c12a764001157d",
+            "doc_04c80e4b12d96b3dde71192f73265ca8",
+            "doc_9814eec1d1c7f7982050fa0527cdc5ca",
+            "doc_1f9132b20785a17ed768b56b846b5d99",
+            "doc_107c416e425125e8cd910459d6bc4ac6"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.8514
+        },
+        {
+          "query": "Чем рассчитались с поставщиком драгоценного кольца для царевны Натальи?",
+          "expected": [
+            "doc_45ef74278a6b26c033296fabe72c986d"
+          ],
+          "returned": [
+            "doc_691337128e170ab51023ff323edc979d",
+            "doc_edcb1cf4dd0df1f2de7678e7fd8a57ba",
+            "doc_00823299fa6f73200534688b194da1ca",
+            "doc_02e67f8fe3214aed9471b46fbd18e863",
+            "doc_ddf59ead3abe70f9ed6e0c7677f26aed"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.0633
+        },
+        {
+          "query": "Как в январе взимали налог с купцов и крестьян?",
+          "expected": [
+            "doc_4d5b613aab91f545de836b97a65b5be9"
+          ],
+          "returned": [
+            "doc_1b99f773741c2e6aebc1159824e1063f",
+            "doc_4537133824fe1330d64c92581d4fed6a",
+            "doc_d35fa414af5d01b603b4ec2df0f0daa6",
+            "doc_4d5b613aab91f545de836b97a65b5be9",
+            "doc_edcb1cf4dd0df1f2de7678e7fd8a57ba"
+          ],
+          "hit": 1,
+          "rr": 0.25,
+          "seconds": 0.0612
+        },
+        {
+          "query": "Кто принял обязанности Витвера после его перевода в Брянск?",
+          "expected": [
+            "doc_d6ea87c9e5d23cdf5d4179c16db3979a"
+          ],
+          "returned": [
+            "doc_d6ea87c9e5d23cdf5d4179c16db3979a",
+            "doc_72cf7339008938bc56fe60d81b28bc08",
+            "doc_c384fcc0068141c7f515903b8a46438a",
+            "doc_12c3e63bf53ad75d5d11916979c3c139",
+            "doc_d35fa414af5d01b603b4ec2df0f0daa6"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0586
+        },
+        {
+          "query": "Как полк преображенцев пополнял потери личного состава?",
+          "expected": [
+            "doc_310de3fcd8d6c1344c0437cf36c3453f"
+          ],
+          "returned": [
+            "doc_310de3fcd8d6c1344c0437cf36c3453f",
+            "doc_b66f83fa641d66e94455dc47458a9bed",
+            "doc_ca85a0d14f9b95948e9e92f22ace63d0",
+            "doc_448489d125518b4e9d69900900efe9c4",
+            "doc_27027d8abe4c95835c89ed60d825de57"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0639
+        },
+        {
+          "query": "Кто разрешил Вахтангу покинуть Персию и приехать в Москву?",
+          "expected": [
+            "doc_43e8db3b084f5dc0e5c45d07d23092e5"
+          ],
+          "returned": [
+            "doc_43e8db3b084f5dc0e5c45d07d23092e5",
+            "doc_cf25b9cbc5e550fc427877074527f05c",
+            "doc_0926152d799d7a5d77e139eb9f9926c2",
+            "doc_3c7eb26de5b4b12631964461368b0724",
+            "doc_525ae8e517fffc6c9f2bcfc016472d2a"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0634
+        },
+        {
+          "query": "Как взыскивали бумаги Петра Бестужева в Митаве?",
+          "expected": [
+            "doc_d874c8e832a4a5ae09db3d25b6dc683b"
+          ],
+          "returned": [
+            "doc_d874c8e832a4a5ae09db3d25b6dc683b",
+            "doc_0d722c9f62d2a9bb8740f456f807594f",
+            "doc_d17d9098ba4c23baa778ad2492a2a88e",
+            "doc_31e92614fa2f3f0513125b20c6f26b8a",
+            "doc_ce89f4d39b5a87f2da6bf8392e4ef165"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0641
+        },
+        {
+          "query": "Кто разбирал спор военного с Солотчинским монастырём?",
+          "expected": [
+            "doc_b66f83fa641d66e94455dc47458a9bed"
+          ],
+          "returned": [
+            "doc_b66f83fa641d66e94455dc47458a9bed",
+            "doc_31e92614fa2f3f0513125b20c6f26b8a",
+            "doc_9c1fe0a60d2cbb9d44ff7a4eb45e8f4e",
+            "doc_6c9d7f0199251d51316330dcb71ac582",
+            "doc_7fda1c5f45e55a88ed74eaa0df7b966f"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0615
+        }
+      ]
+    },
+    "hybrid": {
+      "hit_at_k": 0.875,
+      "mrr_at_k": 0.6917,
+      "median_seconds": 0.0796,
+      "cases": [
+        {
+          "query": "Кому передали награды из канцелярии Меншикова в первый день года?",
+          "expected": [
+            "doc_270bb2e3a58af33af970aed4415ca9e9"
+          ],
+          "returned": [
+            "doc_04c80e4b12d96b3dde71192f73265ca8",
+            "doc_8dc5c16c739588c2d8c12a764001157d",
+            "doc_107c416e425125e8cd910459d6bc4ac6",
+            "doc_9d50a6b67fb4051db4b2694ea7517e5e",
+            "doc_7dc888594093609a029794d4a1c26fbd"
+          ],
+          "hit": 0,
+          "rr": 0,
+          "seconds": 0.1196
+        },
+        {
+          "query": "Чем рассчитались с поставщиком драгоценного кольца для царевны Натальи?",
+          "expected": [
+            "doc_45ef74278a6b26c033296fabe72c986d"
+          ],
+          "returned": [
+            "doc_691337128e170ab51023ff323edc979d",
+            "doc_ddf59ead3abe70f9ed6e0c7677f26aed",
+            "doc_b01f67b73009ee26177837a3d186f767",
+            "doc_1b99f773741c2e6aebc1159824e1063f",
+            "doc_45ef74278a6b26c033296fabe72c986d"
+          ],
+          "hit": 1,
+          "rr": 0.2,
+          "seconds": 0.0686
+        },
+        {
+          "query": "Как в январе взимали налог с купцов и крестьян?",
+          "expected": [
+            "doc_4d5b613aab91f545de836b97a65b5be9"
+          ],
+          "returned": [
+            "doc_d35fa414af5d01b603b4ec2df0f0daa6",
+            "doc_8b92205612069b54a38b2c9c201b9721",
+            "doc_4d5b613aab91f545de836b97a65b5be9",
+            "doc_1b99f773741c2e6aebc1159824e1063f",
+            "doc_edcb1cf4dd0df1f2de7678e7fd8a57ba"
+          ],
+          "hit": 1,
+          "rr": 0.3333333333333333,
+          "seconds": 0.0697
+        },
+        {
+          "query": "Кто принял обязанности Витвера после его перевода в Брянск?",
+          "expected": [
+            "doc_d6ea87c9e5d23cdf5d4179c16db3979a"
+          ],
+          "returned": [
+            "doc_d6ea87c9e5d23cdf5d4179c16db3979a",
+            "doc_3ef60696baf2ab8ed0483b1966a4c451",
+            "doc_12c3e63bf53ad75d5d11916979c3c139",
+            "doc_151a4f8a6f570f7946c1d7c18f819f31",
+            "doc_72cf7339008938bc56fe60d81b28bc08"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0692
+        },
+        {
+          "query": "Как полк преображенцев пополнял потери личного состава?",
+          "expected": [
+            "doc_310de3fcd8d6c1344c0437cf36c3453f"
+          ],
+          "returned": [
+            "doc_310de3fcd8d6c1344c0437cf36c3453f",
+            "doc_a4ef2d0fd753a1803978db6fa3566637",
+            "doc_b66f83fa641d66e94455dc47458a9bed",
+            "doc_e6486fd651a530a9303a25d6716bf32b",
+            "doc_448489d125518b4e9d69900900efe9c4"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0823
+        },
+        {
+          "query": "Кто разрешил Вахтангу покинуть Персию и приехать в Москву?",
+          "expected": [
+            "doc_43e8db3b084f5dc0e5c45d07d23092e5"
+          ],
+          "returned": [
+            "doc_43e8db3b084f5dc0e5c45d07d23092e5",
+            "doc_0926152d799d7a5d77e139eb9f9926c2",
+            "doc_525ae8e517fffc6c9f2bcfc016472d2a",
+            "doc_cf25b9cbc5e550fc427877074527f05c",
+            "doc_7bf1bfdc4e6eb4e65425f59cdbc65ec4"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0912
+        },
+        {
+          "query": "Как взыскивали бумаги Петра Бестужева в Митаве?",
+          "expected": [
+            "doc_d874c8e832a4a5ae09db3d25b6dc683b"
+          ],
+          "returned": [
+            "doc_d874c8e832a4a5ae09db3d25b6dc683b",
+            "doc_0d722c9f62d2a9bb8740f456f807594f",
+            "doc_d8ccecfd72f1f69619805c2ce777b232",
+            "doc_ce89f4d39b5a87f2da6bf8392e4ef165",
+            "doc_8e570c64f565ad1bbd4b3f1668e30197"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.0812
+        },
+        {
+          "query": "Кто разбирал спор военного с Солотчинским монастырём?",
+          "expected": [
+            "doc_b66f83fa641d66e94455dc47458a9bed"
+          ],
+          "returned": [
+            "doc_b66f83fa641d66e94455dc47458a9bed",
+            "doc_31e92614fa2f3f0513125b20c6f26b8a",
+            "doc_691337128e170ab51023ff323edc979d",
+            "doc_a5435f4765116961d83ccbd7a189e2f0",
+            "doc_6c9d7f0199251d51316330dcb71ac582"
+          ],
+          "hit": 1,
+          "rr": 1.0,
+          "seconds": 0.078
+        }
+      ]
+    }
+  }
+}
