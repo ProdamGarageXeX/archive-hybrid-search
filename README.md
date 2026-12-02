@@ -88,5 +88,3 @@ bash scripts/start.sh
 .venv/bin/python -m unittest corpus.test_corpus -v
 .venv/bin/python run.py evaluate --split test --k 5
 ```
-
-Роли участников, зависимости между вкладами и бюджет ресурсов описаны в [архитектуре](docs/Архитектура.md). ФИО и адрес репозитория заполняет команда при публикации. Подтверждённое покрытие предобработки и ограничения датировки приведены в [карточке данных](docs/05_Dataset_card.md).
