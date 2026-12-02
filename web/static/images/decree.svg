@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%">
+  <defs>
+    <linearGradient id="parchment" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="50%" stop-color="#f4ecd8"/>
+      <stop offset="100%" stop-color="#e8dcbf"/>
+    </linearGradient>
+    <radialGradient id="seal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c9382b"/>
+      <stop offset="70%" stop-color="#931e15"/>
+      <stop offset="100%" stop-color="#5a0e08"/>
+    </radialGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="400" height="240" fill="#2b231a"/>
+  <!-- Parchment Sheet -->
+  <rect x="25" y="15" width="350" height="210" rx="4" fill="url(#parchment)" filter="url(#shadow)"/>
+  <rect x="35" y="25" width="330" height="190" fill="none" stroke="#8c7355" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <rect x="39" y="29" width="322" height="182" fill="none" stroke="#8c7355" stroke-width="0.5"/>
+
+  <!-- Heading Decor -->
+  <text x="200" y="55" font-family="'Cinzel', 'Georgia', serif" font-size="14" font-weight="bold" fill="#4a3728" text-anchor="middle" letter-spacing="3">ИМПЕРАТОРСКIЙ УКАЗЪ</text>
+  <line x1="80" y1="65" x2="320" y2="65" stroke="#8c7355" stroke-width="1"/>
+  <circle cx="200" cy="65" r="3" fill="#8c7355"/>
+
+  <!-- Text lines imitation -->
+  <line x1="55" y1="85" x2="345" y2="85" stroke="#7a6855" stroke-width="1.5" opacity="0.6"/>
+  <line x1="55" y1="102" x2="345" y2="102" stroke="#7a6855" stroke-width="1.5" opacity="0.6"/>
+  <line x1="55" y1="119" x2="345" y2="119" stroke="#7a6855" stroke-width="1.5" opacity="0.6"/>
+  <line x1="55" y1="136" x2="260" y2="136" stroke="#7a6855" stroke-width="1.5" opacity="0.6"/>
+  <line x1="55" y1="153" x2="250" y2="153" stroke="#7a6855" stroke-width="1.5" opacity="0.6"/>
+  <line x1="55" y1="170" x2="240" y2="170" stroke="#7a6855" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Imperial Wax Seal -->
+  <g transform="translate(295, 155)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="32" fill="url(#seal)"/>
+    <circle cx="0" cy="0" r="27" fill="none" stroke="#e67e22" stroke-width="1" stroke-dasharray="2,2"/>
+    <!-- Double-headed Eagle Icon Simplified -->
+    <path d="M-10,-12 L-6,-8 L-2,-14 L2,-14 L6,-8 L10,-12 L8,-2 L14,4 L8,8 L4,14 L0,11 L-4,14 L-8,8 L-14,4 L-8,-2 Z" fill="#ffd700" opacity="0.9"/>
+    <circle cx="0" cy="-3" r="4" fill="#931e15"/>
+  </g>
+</svg>

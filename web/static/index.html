@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поиск по архивной коллекции</title>
+  <link rel="stylesheet" href="/static/style.css?v=7">
+  <script src="/static/catalog.js?v=9" defer></script>
+</head>
+<body>
+<header>
+  <div class="mast">Архивная коллекция</div>
+  <nav aria-label="Разделы каталога">
+    <a href="#catalog" id="open-search" aria-current="page">Поиск по описанию</a>
+    <a href="#documents" id="open-documents">Документы</a>
+  </nav>
+</header>
+<main>
+  <section id="catalog">
+    <h1>Поиск по описанию</h1>
+    <form id="search-form">
+      <label for="query">Что вы ищете?</label>
+      <div class="search-line">
+        <input id="query" name="query" type="search" maxlength="1000" required
+               placeholder="Например, как боролись с распространением болезней?">
+        <button class="primary" type="submit">Найти</button>
+      </div>
+      <div class="examples">Примеры
+        <button type="button" class="link example">Карантин в Астрахани</button>
+        <button type="button" class="link example">Выплата жалованья</button>
+      </div>
+      <fieldset>
+        <legend>Ограничить поиск</legend>
+        <div class="filters">
+          <div><label for="year_from">Год от</label><input id="year_from" type="number" min="1" max="9999"></div>
+          <div><label for="year_to">Год до</label><input id="year_to" type="number" min="1" max="9999"></div>
+          <div class="facet"><label for="doc_type">Вид документа</label><input id="doc_type" placeholder="Любой" maxlength="200" autocomplete="off"></div>
+          <div class="facet"><label for="person">Персона</label><input id="person" placeholder="Все имена" maxlength="200" autocomplete="off"></div>
+          <div class="facet"><label for="place">Место</label><input id="place" placeholder="Все места" maxlength="200" autocomplete="off"></div>
+        </div>
+        <button class="link" id="reset" type="button">Сбросить фильтры</button>
+        <p id="facet-status" class="meta" role="status"></p>
+        <details id="hidden-entities" hidden>
+          <summary>Скрытые имена и места</summary>
+          <ul id="hidden-entities-list"></ul>
+        </details>
+      </fieldset>
+      <fieldset class="search-modes">
+        <legend>Режим поиска</legend>
+        <label><input type="radio" name="search-mode" value="semantic"> Семантический</label>
+        <label><input type="radio" name="search-mode" value="fulltext"> Полнотекстовый</label>
+        <label><input type="radio" name="search-mode" value="hybrid" checked> Гибридный · BM25 + смысловой</label>
+      </fieldset>
+      <div class="mode">
+        <label><input id="rag" type="checkbox"> Ответ по источникам (GigaChat)</label>
+        <button id="settings-open" type="button" class="link">Настройки</button>
+      </div>
+    </form>
+    <dialog id="settings">
+      <form method="dialog" id="key-form">
+        <h2>Настройки GigaChat</h2>
+        <p>При включённом режиме сервис передаст в GigaChat ваш запрос и до четырёх фрагментов с названиями источников.</p>
+        <label for="key">Ключ авторизации для физического лица</label>
+        <input id="key" type="password" autocomplete="off" spellcheck="false">
+        <p>Вкладка хранит ключ до перезагрузки. Чтобы удалить ключ, оставьте поле пустым и нажмите «Сохранить».</p>
+        <p>
+          <label for="gigachat-model">Модель</label>
+          <select id="gigachat-model"><option value="">Автоматически</option></select>
+          <button type="button" id="load-models">Загрузить модели</button>
+        </p>
+        <p id="models-status" role="status"></p>
+        <button value="save">Сохранить</button>
+        <button type="button" id="cancel-settings">Отмена</button>
+      </form>
+    </dialog>
+  </section>
+  <section id="results" aria-labelledby="results-heading">
+    <h2 id="results-heading">Найденные документы</h2>
+    <p id="status" role="status">Введите запрос на современном русском языке.</p>
+    <section id="answer" hidden><h3>Ответ по источникам</h3><div id="answer-body" aria-live="polite"></div></section>
+    <ol id="cards"></ol>
+  </section>
+  <section id="documents" hidden aria-labelledby="documents-heading">
+    <h1 id="documents-heading">Документы</h1>
+    <div id="upload">
+      <form id="upload-form" aria-label="Добавить документ">
+        <label for="file">Файлы DOCX до 16 МиБ каждый</label>
+        <input id="file" type="file" accept=".docx" multiple required>
+        <button type="submit">Добавить в очередь</button>
+      </form>
+      <p id="upload-status" role="status"></p>
+      <ol id="upload-queue" aria-label="Очередь загрузки" hidden></ol>
+    </div>
+    <p id="documents-status" role="status"></p>
+    <form id="documents-form" hidden>
+      <ul id="documents-list"></ul>
+      <button id="delete-documents" type="submit" disabled>Удалить выбранные</button>
+    </form>
+  </section>
+  <dialog id="fragment" aria-labelledby="fragment-heading">
+    <form method="dialog" class="dialog-close"><button type="submit">Закрыть</button></form>
+    <h2 id="fragment-heading">Фрагмент</h2>
+    <p id="fragment-status" role="status"></p>
+    <div id="fragment-content" hidden>
+      <div id="reading-modes" role="group" aria-label="Вариант текста">
+        <button type="button" data-mode="normalized" aria-pressed="true">Современная орфография</button>
+        <button type="button" data-mode="original" aria-pressed="false">Оригинал</button>
+        <button type="button" data-mode="compare" aria-pressed="false">Сравнить рядом</button>
+      </div>
+      <div id="reading-columns">
+        <section id="normalized-panel"><h3>Современная орфография</h3><div id="normalized-text" class="fragment-text"></div></section>
+        <section id="original-panel" hidden><h3>Оригинал</h3><div id="original-text" class="fragment-text"></div></section>
+      </div>
+      <p class="meta" id="fragment-source"></p>
+    </div>
+  </dialog>
+</main>
+</body>
+</html>
