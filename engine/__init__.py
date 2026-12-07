@@ -277,7 +277,8 @@ def search(query, top_k=10, filters=None, *, method="hybrid"):
 def read_fragment(document_id, position):
     with _connect() as db:
         row = db.execute("""
-            SELECT d.title, s.name AS source, c.original
+            SELECT d.title, s.name AS source, c.original,
+                   (SELECT count(*) FROM archive24.chunks WHERE document_id = c.document_id) AS total_chunks
             FROM archive24.chunks c
             JOIN archive24.documents d ON d.id = c.document_id
             JOIN archive24.sources s ON s.digest = d.source_digest

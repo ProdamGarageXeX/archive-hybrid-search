@@ -104,7 +104,11 @@ function sourceLabel(item, position) {
     .filter(Boolean).join(" · ");
 }
 
+let currentFragment = null;
+let currentReadingMode = "normalized";
+
 function readingMode(mode) {
+  currentReadingMode = mode;
   el("normalized-panel").hidden = mode === "original";
   el("original-panel").hidden = mode === "normalized";
   el("reading-columns").classList.toggle("compare", mode === "compare");
@@ -113,7 +117,7 @@ function readingMode(mode) {
   }
 }
 
-async function openFragment(item) {
+async function openFragment(item, resetMode = true) {
   const dialog = el("fragment");
   reading?.abort();
   const controller = new AbortController();
@@ -126,10 +130,16 @@ async function openFragment(item) {
     const data = await request("/fragments/" + encodeURIComponent(item.id) + "/" + item.position,
       {signal: controller.signal});
     if (controller.signal.aborted) return;
+    const total = data.total_chunks || 1;
+    currentFragment = {id: item.id, position: item.position, date: item.date, total};
     el("normalized-text").textContent = data.normalized;
     el("original-text").textContent = data.original;
     el("fragment-source").textContent = sourceLabel({...data, date: item.date}, item.position);
-    readingMode("normalized");
+    el("fragment-pos").textContent = "Фрагмент " + (item.position + 1) + " из " + total;
+    el("fragment-prev").disabled = item.position <= 0;
+    el("fragment-next").disabled = item.position + 1 >= total;
+    el("fragment-nav").hidden = total <= 1;
+    readingMode(resetMode ? "normalized" : currentReadingMode);
     el("fragment-status").textContent = "";
     el("fragment-content").hidden = false;
   } catch (error) {
@@ -140,6 +150,16 @@ async function openFragment(item) {
 for (const button of el("reading-modes").querySelectorAll("button")) {
   button.addEventListener("click", () => readingMode(button.dataset.mode));
 }
+el("fragment-prev").addEventListener("click", () => {
+  if (currentFragment && currentFragment.position > 0) {
+    openFragment({...currentFragment, position: currentFragment.position - 1}, false);
+  }
+});
+el("fragment-next").addEventListener("click", () => {
+  if (currentFragment && currentFragment.position + 1 < currentFragment.total) {
+    openFragment({...currentFragment, position: currentFragment.position + 1}, false);
+  }
+});
 el("fragment").addEventListener("close", () => {
   if (!el("fragment").open) reading?.abort();
 });

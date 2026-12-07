@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Поиск по архивной коллекции</title>
-  <link rel="stylesheet" href="/static/style.css?v=7">
-  <script src="/static/catalog.js?v=9" defer></script>
+  <link rel="stylesheet" href="/static/style.css?v=8">
+  <script src="/static/catalog.js?v=10" defer></script>
 </head>
 <body>
 <header>
@@ -110,6 +110,11 @@
       <div id="reading-columns">
         <section id="normalized-panel"><h3>Современная орфография</h3><div id="normalized-text" class="fragment-text"></div></section>
         <section id="original-panel" hidden><h3>Оригинал</h3><div id="original-text" class="fragment-text"></div></section>
+      </div>
+      <div id="fragment-nav" class="fragment-nav">
+        <button type="button" id="fragment-prev">← Предыдущий</button>
+        <span id="fragment-pos" class="meta"></span>
+        <button type="button" id="fragment-next">Следующий →</button>
       </div>
       <p class="meta" id="fragment-source"></p>
     </div>
