@@ -16,7 +16,7 @@ from . import gigachat, import_queue
 
 STATIC = Path(__file__).with_name("static")
 MAX_DOCX = 16 * 1024 * 1024
-app = FastAPI(title="Архивная коллекция", version="1.0", docs_url=None, redoc_url=None)
+app = FastAPI(title="Архивная коллекция", version="1.0")
 app.mount("/static", StaticFiles(directory=STATIC), name="static")
 
 
